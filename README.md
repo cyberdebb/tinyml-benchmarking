@@ -1,4 +1,4 @@
-# Benchmarking de Modelos TinyML para Detecção de Arritmias Cardíacas
+# Benchmarking de Modelos TinyML em Microcontroladores: Desempenho Preditivo, Latência, Memória e Consumo Energético na Classificação de Batimentos Cardíacos
 
 Comparação de **seis classificadores de batimentos de ECG** rodando em **dois
 microcontroladores**: um ESP32-S3 (Xtensa LX7) e uma STM32 NUCLEO-F767ZI
